@@ -1,4 +1,8 @@
 package com.example.zakati;
+import android.content.SharedPreferences;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 import android.graphics.drawable.GradientDrawable;
 import android.app.*;
 import android.os.*;
