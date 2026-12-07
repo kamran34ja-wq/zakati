@@ -86,7 +86,7 @@ public class MainActivity extends Activity {
         moneyInput = edit("مثال: 150000", false); root.addView(moneyInput);
         yearText = text("هل مرّ حول هجري كامل على المال؟",16,green,true); yearText.setPadding(0,16,0,6); root.addView(yearText);
         Switch sw = new Switch(this); sw.setText("نعم، مرّ حول هجري كامل"); sw.setTextSize(15); sw.setTextColor(green);
-        sw.setLayoutDirection(View.RTL); sw.setOnCheckedChangeListener((v,c)->{hawl=c; calculate(); save();}); root.addView(sw);
+        sw.setLayoutDirection(View.LAYOUT_DIRECTION_RTL); sw.setOnCheckedChangeListener((v,c)->{hawl=c; calculate(); save();}); root.addView(sw);
 
         addGap(root,18);
         LinearLayout summary = column(); summary.setPadding(20,18,20,18); summary.setBackground(bg(mint,22));
